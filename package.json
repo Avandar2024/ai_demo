@@ -1,0 +1,14 @@
+{
+  "name": "clickable-elements-highlighter",
+  "version": "1.0.0",
+  "description": "浏览器插件 - 标记可点击元素",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/chrome": "^0.0.251"
+  }
+}
+

@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "可点击元素标记器",
+  "version": "1.0.0",
+  "description": "查找并标记页面上的可点击元素",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabs",
+    "downloads",
+    "windows"
+  ],
+  "action": {
+    "default_popup": "src/popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
+
